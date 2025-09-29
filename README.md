@@ -1,54 +1,88 @@
-# AI-Powered Sports Talent Assessment Platform
+# 🏆 AI-Powered Sports Talent Assessment Platform
 
-## Overview
-A comprehensive mobile and web platform for democratizing sports talent assessment in India, developed for the Sports Authority of India (SAI).
+[Live Demo](https://sports-talent-assessment.netlify.app)
 
-## Features
-- **Three-tier Authentication System**
-  - Athletes/Students
-  - Coaches/Trainers  
-  - SAI Officials (VIP Access)
+## 📖 Overview
+A comprehensive **mobile and web platform** for democratizing sports talent assessment in India, developed for the **Sports Authority of India (SAI)**.  
+The platform empowers athletes, coaches, and officials with AI-driven performance insights.
 
-- **Core Functionality**
-  - Video recording for fitness assessments
-  - AI-powered performance analysis
-  - Cheat detection and verification
-  - Offline video analysis capabilities
-  - Performance benchmarking
-  - Gamified user interface
+---
 
-- **Navigation Sections**
-  - Home
-  - Sports Categories
-  - Contact
-  - About
-  - Puzzle Games
+## ✨ Features
+### 🔐 Three-tier Authentication System
+- **Athletes / Students**
+- **Coaches / Trainers**
+- **SAI Officials (VIP Access)**
 
-## Tech Stack
-- **Frontend**: React.js with modern UI/UX
-- **Backend**: Node.js with Express
-- **Database**: MongoDB Atlas
-- **AI/ML**: TensorFlow.js for on-device analysis
-- **Authentication**: JWT tokens
+### ⚡ Core Functionality
+- 🎥 **Video Recording** for fitness assessments  
+- 🤖 **AI-Powered Performance Analysis** using TensorFlow.js  
+- 🕵️ **Cheat Detection & Verification**  
+- 📡 **Offline Video Analysis** capabilities  
+- 📊 **Performance Benchmarking** against standards  
+- 🎮 **Gamified User Interface** for engagement
 
-## Project Structure
-```
-sports-talent-platform/
-├── frontend/          # React application
-├── backend/           # Node.js server
-├── mobile/            # React Native app (future)
-├── docs/              # Documentation
+### 🧭 Navigation Sections
+- Home  
+- Sports Categories  
+- Contact  
+- About  
+- Puzzle Games
+
+---
+
+## 🛠 Tech Stack
+| Layer       | Technology        |
+|-------------|--------------------|
+| **Frontend** | React.js (modern UI/UX) |
+| **Backend**  | Node.js with Express |
+| **Database** | MongoDB Atlas |
+| **AI/ML**    | TensorFlow.js (on-device analysis) |
+| **Auth**     | JWT Tokens |
+
+---
+
+## 📂 Project Structure
+sports-talent-assessement-main/
+├── frontend/ # React application
+├── backend/ # Node.js server
+├── mobile/ # React Native app (future)
+├── docs/ # Documentation
 └── README.md
-```
 
-## Getting Started
-1. Clone the repository
-2. Install dependencies: `npm install`
-3. Set up environment variables
-4. Run development servers
+yaml
+Copy code
 
-## Environment Variables
-Create `.env` files in both frontend and backend directories with MongoDB Atlas credentials.
-#   s p o r t s - t a l e n t - a s s e s s e m e n t - m a i n 
- 
- 
+---
+
+## 🚀 Getting Started
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/harshith1476/sports-talent-assessement-main.git
+Install dependencies (in both frontend & backend)
+
+bash
+Copy code
+npm install
+Set up environment variables
+
+Create .env files in both frontend and backend directories.
+
+Add MongoDB Atlas credentials and any API keys.
+
+Run development servers
+
+bash
+Copy code
+# Frontend
+cd frontend
+npm start
+
+# Backend
+cd backend
+npm run dev
+🌐 Deployment
+The web app is live at sports-talent-assessment.netlify.app.
+
+📜 License
+This project is licensed under the MIT License – feel free to use and adapt.
