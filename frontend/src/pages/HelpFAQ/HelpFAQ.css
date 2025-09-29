@@ -1,0 +1,714 @@
+/* ========================================================
+   SAI SPORTS TALENT PLATFORM - Help & FAQ Page Styles
+   ======================================================== */
+
+/* Official Government Design System Variables */
+:root {
+  /* Official Government Colors */
+  --gov-navy: #1a365d;
+  --gov-blue: #2b6cb0;
+  --gov-gold: #d69e2e;
+  --gov-red: #c53030;
+  --gov-white: #ffffff;
+  --gov-cream: #faf5f0;
+  --gov-gray: #4a5568;
+  --gov-light-gray: #e2e8f0;
+  --gov-light-blue: #f7fafc;
+  --gov-border: #e2e8f0;
+
+  /* Typography */
+  --font-modern: 'Inter', 'Segoe UI', sans-serif;
+  --font-official: 'Times New Roman', serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+
+  /* Spacing System */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 0.75rem;
+  --spacing-lg: 1rem;
+  --spacing-xl: 1.25rem;
+  --spacing-2xl: 1.5rem;
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+}
+
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+}
+
+.help-faq {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--gov-cream) 0%, var(--gov-light-gray) 50%, var(--gov-white) 100%);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  color: var(--gov-gray);
+}
+
+/* Header Section */
+.help-header {
+  padding: var(--spacing-xl) 0 var(--spacing-lg);
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(26, 54, 93, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(214, 158, 46, 0.03) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, var(--gov-navy) 0%, var(--gov-blue) 100%);
+  color: var(--gov-white);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(26, 54, 93, 0.2);
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.page-header p {
+  font-size: 1.2rem;
+  margin: 0;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.search-section {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.search-container {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.search-input {
+  width: 100%;
+  padding: 1rem 1.5rem 1rem 3rem;
+  border: 2px solid var(--gov-light-gray);
+  border-radius: 25px;
+  font-size: 1rem;
+  background: var(--gov-white);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--gov-blue);
+  box-shadow: 0 4px 20px rgba(43, 108, 176, 0.2);
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gov-gray);
+  font-size: 1.1rem;
+}
+
+.help-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid var(--gov-light-gray);
+  flex-wrap: wrap;
+}
+
+.tab-button {
+  padding: 1rem 2rem;
+  border: none;
+  background: transparent;
+  color: var(--gov-gray);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  white-space: nowrap;
+}
+
+.tab-button:hover {
+  color: var(--gov-blue);
+  background: rgba(43, 108, 176, 0.05);
+}
+
+.tab-button.active {
+  color: var(--gov-navy);
+  border-bottom-color: var(--gov-gold);
+  background: rgba(214, 158, 46, 0.1);
+}
+
+.tab-content {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Video Guide Styles */
+.video-guide {
+  background: var(--gov-white);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.guide-section {
+  margin-bottom: 3rem;
+}
+
+.guide-section:last-child {
+  margin-bottom: 0;
+}
+
+.guide-section h2 {
+  color: var(--gov-navy);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.guide-section h3 {
+  color: var(--gov-blue);
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 2rem 0 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.steps-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border-radius: 8px;
+  border-left: 4px solid var(--gov-gold);
+}
+
+.step-number {
+  background: var(--gov-gold);
+  color: var(--gov-dark);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.step-content h4 {
+  color: var(--gov-navy);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+}
+
+.step-content p {
+  color: var(--gov-gray);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.tip-card {
+  background: var(--gov-white);
+  border: 2px solid var(--gov-light-gray);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.tip-card:hover {
+  border-color: var(--gov-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(43, 108, 176, 0.15);
+}
+
+.tip-card h4 {
+  color: var(--gov-navy);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tip-card p {
+  color: var(--gov-gray);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FAQ Styles */
+.faq-section {
+  background: var(--gov-white);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.faq-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.faq-category {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border-radius: 8px;
+  padding: 1.5rem;
+  border-left: 4px solid var(--gov-blue);
+}
+
+.faq-category h3 {
+  color: var(--gov-navy);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.faq-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.faq-item {
+  margin-bottom: 1rem;
+  border: 1px solid var(--gov-light-gray);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--gov-white);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  border: none;
+  background: var(--gov-white);
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--gov-navy);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question:hover {
+  background: var(--gov-cream);
+}
+
+.faq-question.active {
+  background: linear-gradient(135deg, var(--gov-blue) 0%, var(--gov-navy) 100%);
+  color: var(--gov-white);
+}
+
+.faq-toggle {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.faq-question.active .faq-toggle {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 1.5rem;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: var(--gov-cream);
+}
+
+.faq-answer.open {
+  padding: 1.5rem;
+  max-height: 500px;
+}
+
+.faq-answer p {
+  color: var(--gov-gray);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Troubleshooting Styles */
+.troubleshooting-section {
+  background: var(--gov-white);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.problem-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.problem-category {
+  border: 2px solid var(--gov-light-gray);
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.problem-category:hover {
+  border-color: var(--gov-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(43, 108, 176, 0.15);
+}
+
+.problem-category h3 {
+  color: var(--gov-navy);
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.solutions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.solution-item {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  border-radius: 6px;
+  border-left: 3px solid var(--gov-green);
+}
+
+.solution-item h4 {
+  color: var(--gov-navy);
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+}
+
+.solution-item p {
+  color: var(--gov-gray);
+  line-height: 1.6;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Contact Support Styles */
+.contact-section {
+  background: var(--gov-white);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-methods {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.contact-card {
+  text-align: center;
+  padding: 2rem;
+  border: 2px solid var(--gov-light-gray);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  border-color: var(--gov-blue);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(43, 108, 176, 0.15);
+}
+
+.contact-icon {
+  font-size: 3rem;
+  color: var(--gov-blue);
+  margin-bottom: 1rem;
+}
+
+.contact-card h3 {
+  color: var(--gov-navy);
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+}
+
+.contact-card p {
+  color: var(--gov-gray);
+  line-height: 1.6;
+  margin: 0 0 1.5rem 0;
+}
+
+.contact-btn {
+  background: var(--gov-gold);
+  color: var(--gov-dark);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.contact-btn:hover {
+  background: #e6b800;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(214, 158, 46, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-header {
+    padding: 2rem 1rem;
+  }
+  
+  .page-header h1 {
+    font-size: 2rem;
+  }
+  
+  .help-tabs {
+    flex-direction: column;
+    border-bottom: none;
+  }
+  
+  .tab-button {
+    border-bottom: none;
+    border-right: 3px solid transparent;
+    text-align: left;
+  }
+  
+  .tab-button.active {
+    border-right-color: var(--gov-gold);
+    border-bottom-color: transparent;
+  }
+  
+  .tips-grid,
+  .faq-categories,
+  .problem-categories,
+  .contact-methods {
+    grid-template-columns: 1fr;
+  }
+  
+  .step-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .step-number {
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 0.5rem;
+  }
+  
+  .video-guide,
+  .faq-section,
+  .troubleshooting-section,
+  .contact-section {
+    padding: 1rem;
+  }
+  
+  .search-input {
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+  }
+  
+  .search-icon {
+    left: 0.75rem;
+  }
+}
+
+/* ==========================================================
+   Styles aligned with HelpFAQ.js class names
+   (We keep existing styles above; these add missing mappings)
+   ========================================================== */
+
+/* Wrapper */
+.help-faq {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--gov-cream) 0%, var(--gov-light-gray) 50%, var(--gov-white) 100%);
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+/* Header */
+.help-header {
+  padding: 2.5rem 0;
+  background: linear-gradient(135deg, var(--gov-navy) 0%, var(--gov-blue) 100%);
+  color: var(--gov-white);
+  border-bottom: 4px solid var(--gov-gold);
+}
+.help-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  font-weight: 800;
+}
+.help-header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Tabs (navigation) */
+.help-nav { background: var(--gov-white); border-bottom: 1px solid var(--gov-light-gray); }
+.nav-tabs {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  flex-wrap: wrap;
+}
+.nav-tab {
+  border: 2px solid transparent;
+  background: #f7f9fc;
+  color: var(--gov-gray);
+  padding: 0.6rem 1rem;
+  border-radius: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.nav-tab:hover { border-color: var(--gov-gold); color: var(--gov-navy); }
+.nav-tab.active { background: var(--gov-navy); color: var(--gov-white); border-color: var(--gov-gold); }
+.tab-icon { font-size: 1.1rem; }
+
+/* Content wrapper */
+.help-content { padding: 2rem 0; }
+
+/* Section header */
+.section-header { margin-bottom: 1.25rem; }
+.section-header h2 { margin: 0 0 0.25rem 0; color: var(--gov-navy); font-weight: 800; font-size: 1.5rem; }
+.section-header p { margin: 0; color: var(--gov-gray); }
+
+/* Video guide cards */
+.video-guide-section { background: var(--gov-white); border: 1px solid #e9eef5; border-radius: 12px; padding: 1.25rem; box-shadow: 0 6px 16px rgba(16,24,40,0.06); }
+.steps-container { display: flex; flex-direction: column; gap: 1rem; }
+.step-card { background: #fbfdff; border: 1px solid #e9eef5; border-radius: 12px; padding: 1rem; }
+.step-header { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 0.75rem; }
+.step-number { background: var(--gov-gold); color: var(--gov-dark); width: 28px; height: 28px; border-radius: 50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size: 0.9rem; }
+.step-icon { font-size: 1.25rem; opacity: 0.9; }
+.step-title h3 { margin: 0; color: var(--gov-navy); font-size: 1.1rem; }
+.step-title p { margin: 2px 0 0 0; color: var(--gov-gray); font-size: 0.95rem; }
+
+.step-content { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0.75rem; }
+.step-details, .step-tips { background: #fff; border: 1px solid #edf1f7; border-radius: 10px; padding: 0.75rem 1rem; }
+.step-details h4, .step-tips h4 { margin: 0 0 0.5rem 0; color: var(--gov-blue); font-size: 1rem; }
+.step-details ul, .step-tips ul { margin: 0; padding-left: 1.1rem; color: var(--gov-gray); }
+.step-details li, .step-tips li { margin: 0.35rem 0; line-height: 1.5; }
+
+.step-connector { display:flex; align-items:center; justify-content:center; margin-top: 0.75rem; }
+.connector-line { height: 2px; background: #e9eef5; flex: 1; }
+.connector-arrow { margin-left: 0.5rem; color: var(--gov-gray); }
+
+/* Quick checklist */
+.quick-checklist { margin-top: 1.25rem; }
+.quick-checklist h3 { margin: 0 0 0.5rem 0; color: var(--gov-navy); font-size: 1.1rem; }
+.checklist-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
+.checklist-item { display:flex; align-items:center; gap: 0.5rem; background:#fff; border:1px solid #edf1f7; border-radius: 8px; padding: 0.6rem 0.75rem; }
+
+/* FAQ (matches HelpFAQ.js structure) */
+.faq-section .section-header h2 { color: var(--gov-navy); }
+.faq-list .faq-item { border: 1px solid #e9eef5; border-radius: 10px; background: #fff; box-shadow: 0 2px 8px rgba(16,24,40,0.04); }
+.faq-item .faq-question { padding: 0.9rem 1.1rem; }
+.faq-item .faq-question.expanded { background: #f7f9fc; }
+.faq-answer { padding: 0 1.1rem 1rem 1.1rem; }
+
+/* Troubleshooting */
+.issues-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
+.issue-card { background: #fff; border: 1px solid #e9eef5; border-radius: 12px; padding: 1rem; box-shadow: 0 4px 12px rgba(16,24,40,0.06); }
+.issue-header { display:flex; align-items:center; gap: 0.6rem; }
+.issue-icon { font-size: 1.3rem; }
+.issue-solutions h4 { margin: 0.75rem 0 0.5rem 0; color: var(--gov-blue); }
+.issue-solutions ul { margin: 0; padding-left: 1.1rem; color: var(--gov-gray); }
+.issue-solutions li { margin: 0.35rem 0; }
+.additional-help { margin-top: 1rem; text-align: center; }
+.contact-support-btn { background: var(--gov-gold); color: var(--gov-dark); border: none; padding: 0.65rem 1.1rem; border-radius: 999px; font-weight: 700; cursor: pointer; }
+
+/* Contact */
+.contact-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.contact-card { background:#fff; border:1px solid #e9eef5; border-radius: 12px; padding: 1rem; box-shadow: 0 4px 12px rgba(16,24,40,0.06); }
+.contact-icon { font-size: 2rem; color: var(--gov-blue); }
+.contact-hours { color: var(--gov-gray); font-size: 0.9rem; }
+.contact-btn.primary { background: var(--gov-blue); color: #fff; }
+.contact-btn.secondary { background: #6b7280; color: #fff; }
+.contact-btn.whatsapp { background: #25D366; color: #fff; }
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+  .step-content { grid-template-columns: 1fr; }
+}

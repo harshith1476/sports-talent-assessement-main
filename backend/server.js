@@ -1,0 +1,11 @@
+console.log('❌ WRONG COMMAND!');
+console.log('');
+console.log('🚫 Do NOT use: node server.js');
+console.log('✅ Use this instead: node server-manager.js');
+console.log('');
+console.log('The server manager prevents port conflicts and manages the server properly.');
+console.log('');
+console.log('💡 Run this command now:');
+console.log('   node server-manager.js');
+console.log('');
+process.exit(1);
